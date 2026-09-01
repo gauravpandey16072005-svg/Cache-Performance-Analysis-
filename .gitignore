@@ -1,0 +1,14 @@
+# Compiled executable
+cache_benchmark
+
+# Generated benchmark results
+cache_results.csv
+
+# Object files
+*.o
+
+# CMake/build output
+build/
+
+# macOS
+.DS_Store
